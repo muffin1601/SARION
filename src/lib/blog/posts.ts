@@ -52,6 +52,22 @@ export function getPostsByCategory(categorySlug: string): Post[] {
   return readPosts().filter((p) => p.category === categorySlug);
 }
 
+/**
+ * Categories that currently have at least one published post. Only these get a
+ * route, a sitemap entry and a link from the blog index: an archive with zero
+ * posts is an empty page ("No articles here yet"), which Google reports as a
+ * soft 404. A category reappears automatically when its first post publishes.
+ */
+export function getActiveCategorySlugs(): Set<string> {
+  return new Set(readPosts().map((p) => p.category));
+}
+
+/** Most recent publish/update date among a set of posts (for sitemap lastmod). */
+export function latestPostDate(posts: Post[]): Date | undefined {
+  const times = posts.map((p) => new Date(p.updated ?? p.date).getTime()).filter((t) => !Number.isNaN(t));
+  return times.length ? new Date(Math.max(...times)) : undefined;
+}
+
 /** URL-safe tag slug — tags in frontmatter are freeform ("agency crm"), but
  *  route segments can't contain spaces. */
 export function slugifyTag(tag: string): string {

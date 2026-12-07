@@ -3,12 +3,23 @@ import { getPostBySlug } from "@/lib/blog/posts";
 import { getComparisonBySlug } from "@/content/compare/comparisons";
 import { getIndustryBySlug } from "@/content/solutions/industries";
 import { getResourceBySlug } from "@/content/resources/resources";
+import { getToolEntries } from "@/content/tools/tools";
 import type { Resource } from "@/content/resources/types";
 
 /** Surfaces related resources, blog posts, comparisons, and industry pages —
  *  same 4-source pattern as blog/solutions/compare's related-*-content components. */
 export function RelatedResourceContent({ resource }: { resource: Resource }) {
   const links = [
+    // Calculators that cite this resource — derived in reverse for bidirectional links.
+    ...getToolEntries()
+      .map((t) => t.content)
+      .filter((tool) => tool.relatedResourceSlugs.includes(resource.slug))
+      .slice(0, 2)
+      .map((tool) => ({
+        label: tool.title,
+        description: tool.metaDescription,
+        href: `/tools/${tool.slug}`,
+      })),
     ...resource.relatedResourceSlugs
       .map((slug) => getResourceBySlug(slug))
       .filter((r): r is NonNullable<typeof r> => Boolean(r) && r?.status === "live")

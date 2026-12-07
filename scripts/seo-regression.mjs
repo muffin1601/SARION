@@ -48,4 +48,26 @@ const nextConfig = read("next.config.ts");
 assert.ok(nextConfig.includes('source: "/agency-management-software"'), "Exact-match alias should redirect to the homepage owner");
 assert.ok(nextConfig.includes('source: "/all-in-one-agency-software"'), "All-in-one alias should redirect to the homepage owner");
 
+// --- Indexing-recovery guards (Dec 2026). Each one maps to a root cause in seo-audit/02-ROOT-CAUSE-ANALYSIS.md.
+const marketingConfig = read("apps/marketing/next.config.ts");
+assert.ok(/htmlLimitedBots:\s*\/\.\*\//.test(marketingConfig), "apps/marketing/next.config.ts must set htmlLimitedBots: /.*/ so metadata is in <head> on dynamic routes");
+assert.ok(/htmlLimitedBots:\s*\/\.\*\//.test(nextConfig), "next.config.ts must set htmlLimitedBots: /.*/");
+const sitemapCode = sitemap.replace(/\/\/.*$|\/\*[\s\S]*?\*\//gm, "");
+assert.ok(!/new Date\(\)/.test(sitemapCode) && !/\bconst now\b|\?\? now\b/.test(sitemapCode), "sitemap.ts must not stamp build-time lastmod dates");
+assert.ok(sitemap.includes("getActiveCategorySlugs") && sitemap.includes("getActiveResourceCategorySlugs"), "sitemap must exclude empty category hubs");
+assert.ok(!sitemap.includes("tagRoutes") && !sitemap.includes("getAllTags"), "noindex tag archives must not be in the sitemap");
+assert.ok(!/Host:|host:/.test(robots.replace(/\/\/.*$/gm, "")), "robots must not emit the non-standard Host directive");
+assert.ok(!/disallow:\s*\[\s*"\/"\s*\]/.test(robots), "marketing robots must never disallow everything");
+const tagPage = read("src/app/(marketing)/blog/tag/[tag]/page.tsx");
+assert.ok(tagPage.includes("robots: { index: false, follow: true }"), "tag archives must stay noindex,follow");
+for (const archive of ["category/[category]", "author/[author]", "tag/[tag]"]) {
+  assert.ok(read(`src/app/(marketing)/blog/${archive}/page.tsx`).includes("resolveArchivePage"), `${archive} must 404 out-of-range ?page= values`);
+}
+assert.ok(read("src/app/(marketing)/blog/page.tsx").includes("resolveArchivePage"), "blog index must 404 out-of-range ?page= values");
+
+// Internal links must not carry tracking parameters (they create duplicate URLs).
+const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
+const offenders = walk(path.join(root, "src")).filter((f) => /\.(tsx?|mdx)$/.test(f)).filter((f) => /href=\{?[`"']\/[^`"']*\?(ref|utm_[a-z]+|source)=/.test(fs.readFileSync(f, "utf8")));
+assert.deepEqual(offenders.map((f) => path.relative(root, f)), [], "Internal marketing links must not include ?ref=/utm_ parameters");
+
 console.log(`SEO regression checks passed (${mapCount} keywords, 6 commercial hubs).`);

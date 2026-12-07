@@ -31,4 +31,7 @@ jobs:
       - run: npm run typecheck:app
       - run: npm run seo:check
       - run: npm run build:marketing
+      # Rendered-HTML SEO gate: boots the built marketing app and crawls it
+      # (status codes, canonicals, noindex, robots, sitemap, redirects, links, JSON-LD).
+      - run: npm run seo:audit:local
       - run: npm run build:app

@@ -10,7 +10,7 @@ import { INDUSTRIES } from "@/content/solutions/industries";
 import styles from "./solutions.module.css";
 
 export const metadata: Metadata = {
-  title: "Solutions by Industry",
+  title: "Agency Software by Industry: Marketing, Design, Web & SEO Agencies",
   description:
     "Agency workflow software tailored to how marketing, design, web development, SEO, branding, and creative agencies — plus freelancers and consultants — actually run client work.",
   alternates: { canonical: "/solutions" },

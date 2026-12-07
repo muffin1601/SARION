@@ -39,10 +39,18 @@ const config: NextConfig = {
   output: "standalone",
   outputFileTracingRoot: path.join(__dirname, "../.."),
   reactStrictMode: true,
+  // Next 15 streams <title>, canonical, description and robots into <body> on
+  // dynamically rendered routes (any page that reads searchParams, e.g. the blog
+  // archives) unless the user agent matches this pattern. Production HTML for
+  // /blog had its <title> ~21 KB after </head>. Match every UA so all crawlers,
+  // link unfurlers and SEO tools receive head metadata in the initial HTML.
+  htmlLimitedBots: /.*/,
   async redirects() {
     return [
       { source: "/agency-management-software", destination: "/", permanent: true },
       { source: "/all-in-one-agency-software", destination: "/", permanent: true },
+      // The calculators category never had resources: the 12 calculators live at /tools.
+      { source: "/resources/calculators", destination: "/tools", permanent: true },
       ...legacyAppRoutes.map((source) => ({
         source,
         destination: `${appOrigin}${source}`,

@@ -50,7 +50,7 @@ export const proposalValueEstimatorContent: ToolContent = {
     },
   ],
 
-  relatedResourceSlugs: ["crm-migration-checklist"],
+  relatedResourceSlugs: ["proposal-template", "crm-migration-checklist"],
   relatedBlogSlugs: ["how-to-price-agency-services", "agency-crm-features-that-actually-matter", "client-communication-best-practices"],
   relatedIndustrySlugs: ["marketing-agencies", "consultants"],
   relatedComparisonSlugs: ["agency-crm-vs-spreadsheets"],

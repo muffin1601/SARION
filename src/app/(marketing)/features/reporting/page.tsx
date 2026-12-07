@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Reporting",
+  title: "Agency Reporting: Revenue Trends, Invoice Aging & Top Clients",
   description:
     "Revenue trends, invoice aging, project status, and top clients — real numbers from your actual client work, not manual spreadsheet exports.",
   alternates: { canonical: "/features/reporting" },
@@ -116,6 +116,21 @@ const REPORTING_SECTIONS: ReportingSection[] = [
 ];
 
 const RELATED_LINKS = [
+  {
+    label: "Agency operations software",
+    description: "Reporting as part of the wider agency operating workflow.",
+    href: "/agency-operations",
+  },
+  {
+    label: "Agency profit calculator",
+    description: "Model margin before the numbers show up in your reports.",
+    href: "/tools/agency-profit-calculator",
+  },
+  {
+    label: "Agency KPI tracker",
+    description: "A free template for the metrics behind these reports.",
+    href: "/resources/templates/agency-kpi-tracker",
+  },
   {
     label: "All Features",
     description: "See everything Sarion includes beyond reporting.",

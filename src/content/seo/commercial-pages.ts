@@ -16,11 +16,17 @@ export type CommercialPage = {
   stackTitle: string;
   stackCopy: string;
   faq: { question: string; answer: string }[];
+  /** Internal paths for the "Related pages" block (labels resolved from content registries). */
+  related?: string[];
+  /** ISO date of the last substantive content edit; drives sitemap lastmod. */
+  updatedDate?: string;
 };
 
 export const COMMERCIAL_PAGES: CommercialPage[] = [
   {
     slug: "agency-crm",
+    updatedDate: "2026-12-07",
+    related: ["/blog/what-is-agency-crm", "/blog/how-to-choose-an-agency-crm", "/tools/agency-crm-roi", "/compare/hubspot", "/compare/zoho-crm", "/solutions/consultants"],
     eyebrow: "Agency CRM",
     title: "Agency CRM built for the work after the sale",
     metaTitle: "Agency CRM Software for Client Delivery | Sarion",
@@ -61,6 +67,8 @@ export const COMMERCIAL_PAGES: CommercialPage[] = [
   },
   {
     slug: "client-portal",
+    updatedDate: "2026-12-07",
+    related: ["/portal-demo", "/blog/what-is-a-client-portal", "/blog/reduce-client-status-update-emails", "/solutions/web-development-agencies", "/solutions/design-agencies"],
     eyebrow: "Client Portal for Agencies",
     title: "Give every client one clear place to follow the work",
     metaTitle: "Client Portal for Agencies | Branded Client Workspace",
@@ -100,6 +108,8 @@ export const COMMERCIAL_PAGES: CommercialPage[] = [
   },
   {
     slug: "project-management-for-agencies",
+    updatedDate: "2026-12-07",
+    related: ["/compare/asana", "/compare/clickup", "/compare/monday", "/tools/project-profitability-calculator", "/tools/client-capacity-calculator", "/solutions/creative-agencies"],
     eyebrow: "Agency Project Management",
     title: "Project management that keeps the client relationship attached",
     metaTitle: "Project Management Software for Agencies | Sarion",
@@ -139,6 +149,8 @@ export const COMMERCIAL_PAGES: CommercialPage[] = [
   },
   {
     slug: "agency-invoicing",
+    updatedDate: "2026-12-07",
+    related: ["/blog/invoicing-best-practices-for-agencies", "/blog/how-to-price-agency-services", "/tools/hourly-rate-calculator", "/tools/retainer-pricing-calculator", "/tools/proposal-value-estimator", "/solutions/freelancers"],
     eyebrow: "Agency Invoicing",
     title: "Agency invoicing connected to clients and delivery",
     metaTitle: "Agency Invoicing Software & Invoice Tracking | Sarion",
@@ -178,6 +190,8 @@ export const COMMERCIAL_PAGES: CommercialPage[] = [
   },
   {
     slug: "client-management-software",
+    updatedDate: "2026-12-07",
+    related: ["/blog/client-communication-best-practices", "/blog/how-to-onboard-a-new-client-checklist", "/tools/client-lifetime-value-calculator", "/solutions/branding-agencies", "/solutions/marketing-agencies"],
     eyebrow: "Client Management Software",
     title: "Manage every client relationship from one connected record",
     metaTitle: "Client Management Software for Agencies | Sarion",
@@ -217,6 +231,8 @@ export const COMMERCIAL_PAGES: CommercialPage[] = [
   },
   {
     slug: "agency-operations",
+    updatedDate: "2026-12-07",
+    related: ["/scorecard", "/blog/signs-your-agency-has-outgrown-spreadsheets", "/blog/automating-agency-admin-work", "/compare/agency-crm-vs-spreadsheets", "/tools/agency-growth-score-calculator", "/tools", "/solutions/seo-agencies"],
     eyebrow: "Agency Operations Software",
     title: "Turn scattered agency admin into one operating workflow",
     metaTitle: "Agency Operations Software for Small Teams | Sarion",

@@ -12,7 +12,7 @@ import { siteConfig } from "@/config/site";
 import styles from "./security.module.css";
 
 export const metadata: Metadata = {
-  title: "Security",
+  title: "Security: How Sarion Protects Your Agency's Data",
   description:
     "How Sarion protects your agency's data: account-scoped isolation, encrypted transit, session-based auth, and a straightforward disclosure process.",
   alternates: { canonical: "/security" },

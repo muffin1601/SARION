@@ -11,7 +11,7 @@ import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/seo/schema";
 import styles from "./enterprise.module.css";
 
 export const metadata: Metadata = {
-  title: "Enterprise",
+  title: "Sarion for Larger Agency Teams",
   description:
     "What Sarion offers larger, growing agency teams: scoped permissions, migration help, and dedicated support as you scale beyond a small team.",
   alternates: { canonical: "/enterprise" },

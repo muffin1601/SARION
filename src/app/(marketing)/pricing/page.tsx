@@ -16,7 +16,7 @@ import { isFoundingOfferOpen } from "@/config/plans";
 import styles from "./pricing.module.css";
 
 export const metadata: Metadata = {
-  title: "Pricing",
+  title: "Pricing: Free Plan & Agency Plans with a 14-Day Trial",
   description:
     "Simple, transparent pricing for agencies. Start free or try every premium feature for 14 days — no credit card. Founding pricing locked for life.",
   alternates: { canonical: "/pricing" },

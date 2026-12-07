@@ -25,7 +25,7 @@ import { PortalDemoClient } from "./portal-demo-client";
 import styles from "./portal-demo.module.css";
 
 export const metadata: Metadata = {
-  title: "Portal Demo",
+  title: "Client Portal Demo: See What Your Clients See",
   description:
     "See the Sarion client portal in action — a branded space where your clients track project progress, review work, and stay in the loop.",
   alternates: { canonical: "/portal-demo" },

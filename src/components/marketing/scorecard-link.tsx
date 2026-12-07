@@ -2,14 +2,14 @@
 
 import Link from "next/link";
 
-import { trackEvent } from "@/lib/analytics";
-import { ANALYTICS_EVENTS } from "@/lib/analytics-events";
+import { recordScorecardEntry } from "@/lib/scorecard-entry";
 
 /**
  * Reusable, tracked entry link to the free Scorecard. Records the `placement`
- * on click and carries it into the funnel via `?ref=`, so we can attribute
- * completions to the surface that drove them. Use anywhere on the marketing
- * site (hero, inline, nav) where a Scorecard CTA is needed.
+ * on click (see recordScorecardEntry) so completions can be attributed to the
+ * surface that drove them. The link itself is always the clean `/scorecard`
+ * URL: a `?ref=` query string on internal links created duplicate URLs that
+ * Google reported as "Alternative page with proper canonical tag".
  */
 export function ScorecardLink({
   placement,
@@ -22,9 +22,9 @@ export function ScorecardLink({
 }) {
   return (
     <Link
-      href={`/scorecard?ref=${placement}`}
+      href="/scorecard"
       className={className}
-      onClick={() => trackEvent(ANALYTICS_EVENTS.ScorecardEntryClicked, { placement })}
+      onClick={() => recordScorecardEntry(placement)}
     >
       {children}
     </Link>

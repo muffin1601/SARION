@@ -45,3 +45,13 @@ export function getResourceBySlug(slug: string): Resource | undefined {
 export function getResourcesByCategory(category: string): Resource[] {
   return RESOURCES.filter((r) => r.category === category);
 }
+
+/**
+ * Resource categories that currently contain at least one live resource. Only
+ * these are routed, linked from the hub, and listed in the sitemap — an empty
+ * category hub ("nothing here yet") is reported by Google as a soft 404.
+ * `calculators` is permanently redirected to /tools, where the calculators live.
+ */
+export function getActiveResourceCategorySlugs(): Set<string> {
+  return new Set(RESOURCES.filter((r) => r.status === "live").map((r) => r.category));
+}

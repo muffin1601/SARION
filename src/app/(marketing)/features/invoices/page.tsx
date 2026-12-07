@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Agency Invoicing Software",
+  title: "Invoice Features: Create, Send & Track Overdue Payments",
   description:
     "Create, send, and track invoices — paid, unpaid, overdue — tied directly to the client and project they're for.",
   alternates: { canonical: "/features/invoices" },
@@ -63,6 +63,21 @@ const INVOICES_FAQ = [
 const FAQ_SCHEMA = faqSchema(INVOICES_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Agency invoicing software",
+    description: "How Sarion handles agency billing end to end, and who it suits.",
+    href: "/agency-invoicing",
+  },
+  {
+    label: "Invoice template for agencies",
+    description: "A free invoice structure with the fields agencies actually need.",
+    href: "/resources/templates/invoice-template",
+  },
+  {
+    label: "Invoicing best practices",
+    description: "How agencies get paid on time without awkward follow-ups.",
+    href: "/blog/invoicing-best-practices-for-agencies",
+  },
   {
     label: "All Features",
     description: "See everything Sarion brings together for agency delivery.",

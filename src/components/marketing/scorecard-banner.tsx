@@ -2,15 +2,15 @@
 
 import Link from "next/link";
 
-import { trackEvent } from "@/lib/analytics";
-import { ANALYTICS_EVENTS } from "@/lib/analytics-events";
+import { recordScorecardEntry } from "@/lib/scorecard-entry";
 import styles from "./scorecard-banner.module.css";
 
 /**
  * Lead-magnet CTA band for the marketing site. Drops the free Agency Operations
  * Scorecard in front of visitors where intent is high (e.g. right after the
- * homepage "Problem" section). The `placement` is recorded on click and carried
- * into the funnel via `?ref=`, so we can see which surface drives completions.
+ * homepage "Problem" section). The `placement` is recorded on click (no `?ref=`
+ * query string, which created duplicate crawlable URLs), so we can see which
+ * surface drives completions.
  *
  * Deliberately a SECONDARY conversion path — it captures the visitors who aren't
  * ready to start a trial yet, without competing with the primary trial CTA.
@@ -29,11 +29,9 @@ export function ScorecardBanner({ placement = "home" }: { placement?: string }) 
             every week — with a clear plan to fix it.
           </p>
           <Link
-            href={`/scorecard?ref=${placement}`}
+            href="/scorecard"
             className={`mBtn mBtnPrimary mBtnLg ${styles.cta}`}
-            onClick={() =>
-              trackEvent(ANALYTICS_EVENTS.ScorecardEntryClicked, { placement })
-            }
+            onClick={() => recordScorecardEntry(placement)}
           >
             Get my free score →
           </Link>

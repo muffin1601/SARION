@@ -14,7 +14,7 @@ import { ABOUT_FAQ } from "@/lib/marketing/faq";
 import styles from "./about.module.css";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "About Sarion",
   description:
     "Sarion is an independent software company building tools to help agencies run more efficiently.",
   alternates: { canonical: "/about" },

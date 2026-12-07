@@ -33,6 +33,8 @@ export interface Comparison {
   featured?: boolean;
   /** ISO date string — drives the index's "recently added" ordering. */
   addedDate: string;
+  /** ISO date of the last substantive content edit; drives sitemap lastmod. */
+  updatedDate?: string;
   metaTitle: string;
   metaDescription: string;
   heroHeadline: string;

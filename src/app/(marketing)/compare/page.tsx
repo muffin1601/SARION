@@ -11,7 +11,7 @@ import { COMPARISONS } from "@/content/compare/comparisons";
 import styles from "./compare.module.css";
 
 export const metadata: Metadata = {
-  title: "Compare Sarion",
+  title: "Sarion Comparisons: vs ClickUp, Notion, HubSpot, Asana & More",
   description:
     "Honest, side-by-side comparisons of Sarion against ClickUp, Notion, Monday, Trello, Asana, HubSpot, Zoho CRM, and spreadsheets — for agencies choosing the right tool.",
   alternates: { canonical: "/compare" },

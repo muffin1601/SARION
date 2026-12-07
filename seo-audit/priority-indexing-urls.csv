@@ -1,0 +1,113 @@
+priority,url,page_type,gsc_status_2026_12_07,gsc_last_crawled,action
+1,https://trysarion.com/,Homepage,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/agency-crm,Commercial hub,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/agency-invoicing,Commercial hub,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/agency-operations,Commercial hub,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/blog/agency-crm-features-that-actually-matter,Blog post,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/blog/client-communication-best-practices,Blog post,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/blog/how-to-choose-an-agency-crm,Blog post,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/blog/signs-your-agency-has-outgrown-spreadsheets,Blog post,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/blog/what-is-agency-crm,Blog post,Crawled - currently not indexed,2026-09-04,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/client-management-software,Commercial hub,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/client-portal,Commercial hub,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/features,Feature index,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/features/dashboard,Feature page,Crawled - currently not indexed,2026-12-06,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/project-management-for-agencies,Commercial hub,Not in supplied exports,,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/branding-agencies,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/consultants,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/creative-agencies,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/design-agencies,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/freelancers,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/marketing-agencies,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/seo-agencies,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/solutions/web-development-agencies,Industry solution,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/agency-crm-roi,Calculator tool,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/agency-growth-score-calculator,Calculator tool,Crawled - currently not indexed,2026-09-04,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/client-capacity-calculator,Calculator tool,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/client-lifetime-value-calculator,Calculator tool,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/hourly-rate-calculator,Calculator tool,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/lead-value-calculator,Calculator tool,Crawled - currently not indexed,2026-07-09,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/project-profitability-calculator,Calculator tool,Crawled - currently not indexed,2026-10-18,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/project-timeline-estimator,Calculator tool,Crawled - currently not indexed,2026-09-10,Request indexing (URL Inspection) after deploy
+1,https://trysarion.com/tools/team-cost-calculator,Calculator tool,Crawled - currently not indexed,2026-09-06,Request indexing (URL Inspection) after deploy
+2,https://trysarion.com/compare,Comparison index,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/agency-crm-vs-spreadsheets,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/asana,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/clickup,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/hubspot,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/monday,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/notion,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/trello,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/compare/zoho-crm,Comparison,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/activity-timeline,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/client-portal,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/crm,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/invoices,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/projects,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/reporting,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/tasks,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/features/team-collaboration,Feature page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/pricing,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/solutions,Solutions index,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/tools,Tools index,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/tools/agency-profit-calculator,Calculator tool,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/tools/proposal-value-estimator,Calculator tool,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+2,https://trysarion.com/tools/retainer-pricing-calculator,Calculator tool,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/about,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/affiliate,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog,Blog index,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/author/alia-siddiqui,Blog author archive,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/author/sara-siddiqui,Blog author archive,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/author/ubayy-salman,Blog author archive,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/automating-agency-admin-work,Blog post,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/category/agency-growth,Blog category archive,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/category/automation,Blog category archive,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/category/client-management,Blog category archive,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/category/crm,Blog category archive,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/category/operations,Blog category archive,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/how-to-onboard-a-new-client-checklist,Blog post,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/how-to-price-agency-services,Blog post,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/invoicing-best-practices-for-agencies,Blog post,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/reduce-client-status-update-emails,Blog post,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/blog/what-is-a-client-portal,Blog post,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/case-studies,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/changelog,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/contact,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/customers,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/enterprise,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/free,Company / marketing page,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/integrations,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/partners,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/portal-demo,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/privacy,Legal,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/products,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/products/claude-code-mastery,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources,Resources index,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/checklists,Resource category hub,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/checklists/client-handoff-checklist,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/checklists/crm-migration-checklist,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/checklists/discovery-call-checklist,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/checklists/project-kickoff-checklist,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/checklists/weekly-agency-operations-checklist,Resource,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/guides,Resource category hub,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/guides/agency-process-documentation-guide,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/prompts,Resource category hub,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/prompts/ai-prompt-library-for-agencies,Resource,Crawled - currently not indexed,2026-07-08,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/prompts/claude-prompt-collection,Resource,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/sops,Resource category hub,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/sops/agency-sop-template,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/templates,Resource category hub,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/templates/agency-dashboard-template,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/templates/agency-kpi-tracker,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/templates/client-onboarding-template,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/templates/invoice-template,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/templates/meeting-notes-template,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/resources/templates/proposal-template,Resource,Crawled - currently not indexed,2026-07-09,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/roadmap,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/scorecard,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/security,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/startup-program,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/status,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/terms,Legal,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/trust,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks
+3,https://trysarion.com/why-sarion,Company / marketing page,Not in supplied exports,,Rely on sitemap resubmission; inspect if still excluded after 3 weeks

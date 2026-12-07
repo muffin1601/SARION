@@ -1,10 +1,9 @@
 import Link from "next/link";
 
 import type { Post } from "@/lib/blog/types";
+import { PAGE_SIZE } from "@/lib/blog/pagination";
 import { PostCard } from "./post-card";
 import styles from "./post-grid.module.css";
-
-const PAGE_SIZE = 9;
 
 /** Paginated post grid, shared by the blog index, category, tag, and author archives. */
 export function PostGrid({

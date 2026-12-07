@@ -8,11 +8,15 @@ import { CategoryHubGrid } from "@/components/resources/category-hub-grid";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, itemListSchema } from "@/lib/seo/schema";
 import { RESOURCE_CATEGORIES, getResourceCategoryBySlug } from "@/content/resources/categories";
-import { getResourcesByCategory } from "@/content/resources/resources";
+import { getActiveResourceCategorySlugs, getResourcesByCategory } from "@/content/resources/resources";
 
 export function generateStaticParams() {
-  return RESOURCE_CATEGORIES.map((c) => ({ category: c.slug }));
+  const active = getActiveResourceCategorySlugs();
+  return RESOURCE_CATEGORIES.filter((c) => active.has(c.slug)).map((c) => ({ category: c.slug }));
 }
+
+// Categories without live resources are not served (404), never an empty hub.
+export const dynamicParams = false;
 
 export async function generateMetadata({
   params,
@@ -23,9 +27,10 @@ export async function generateMetadata({
   const category = getResourceCategoryBySlug(slug);
   if (!category) return {};
 
+  const count = getResourcesByCategory(slug).filter((r) => r.status === "live").length;
   return {
-    title: category.name,
-    description: category.description,
+    title: `Free Agency ${category.name}`,
+    description: `${category.description} ${count} free ${category.name.toLowerCase()} for agency teams.`,
     alternates: { canonical: `/resources/${category.slug}` },
     openGraph: {
       title: `${category.name} · Sarion Resources`,
@@ -45,6 +50,7 @@ export default async function ResourceCategoryPage({
   if (!category) notFound();
 
   const resources = getResourcesByCategory(slug).filter((r) => r.status === "live");
+  if (!resources.length) notFound();
   const trail = [
     { name: "Home", path: "/" },
     { name: "Resources", path: "/resources" },

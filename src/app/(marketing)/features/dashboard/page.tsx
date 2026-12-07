@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Dashboard",
+  title: "Agency Dashboard: Revenue, Projects & Overdue Invoices in One View",
   description:
     "A real-time snapshot of revenue, projects, invoices, and team activity — one view of the whole agency, built into Sarion's agency management software.",
   alternates: { canonical: "/features/dashboard" },
@@ -59,6 +59,21 @@ const DASHBOARD_FAQ = [
 const FAQ_SCHEMA = faqSchema(DASHBOARD_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Agency operations software",
+    description: "How the dashboard fits into running day-to-day agency operations.",
+    href: "/agency-operations",
+  },
+  {
+    label: "Agency dashboard template",
+    description: "Prefer a spreadsheet first? A free template tracking the same numbers.",
+    href: "/resources/templates/agency-dashboard-template",
+  },
+  {
+    label: "Agency KPI tracker",
+    description: "The handful of KPIs worth watching every week.",
+    href: "/resources/templates/agency-kpi-tracker",
+  },
   {
     label: "All Features",
     description: "See everything Sarion does in one workspace.",

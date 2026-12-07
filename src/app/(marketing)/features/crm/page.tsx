@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "CRM for Agencies | Agency CRM Software",
+  title: "Client Records, Notes & History: Sarion CRM Features",
   description:
     "Not a sales CRM — a client management system built for ongoing agency-client delivery relationships, where every contact, note, project, and invoice lives on one client record.",
   alternates: { canonical: "/features/crm" },
@@ -63,6 +63,21 @@ const CRM_FAQ = [
 const FAQ_SCHEMA = faqSchema(CRM_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Agency CRM overview",
+    description: "Who Sarion's agency CRM is for, how it compares, and how to start.",
+    href: "/agency-crm",
+  },
+  {
+    label: "Client management software",
+    description: "Managing many ongoing client relationships from one record.",
+    href: "/client-management-software",
+  },
+  {
+    label: "CRM migration checklist",
+    description: "Move clients out of spreadsheets or another CRM without losing history.",
+    href: "/resources/checklists/crm-migration-checklist",
+  },
   {
     label: "All Features",
     description: "See everything Sarion does in one workspace.",

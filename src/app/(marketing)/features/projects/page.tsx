@@ -15,7 +15,7 @@ import type { HomeFaqItem } from "@/lib/marketing/faq";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Agency Project Management Software",
+  title: "Client Project Tracking: Status, Due Dates & Checklists",
   description:
     "Track project status, due dates, and task checklists scoped to each client — every project lives directly on the client record, tied to invoices and portal activity, not a standalone project tool.",
   alternates: { canonical: "/features/projects" },
@@ -65,6 +65,21 @@ const PROJECTS_FAQ: HomeFaqItem[] = [
 const FAQ_SCHEMA = faqSchema(PROJECTS_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Project management for agencies",
+    description: "Why agencies keep projects on the client record, and who it suits.",
+    href: "/project-management-for-agencies",
+  },
+  {
+    label: "Project kickoff checklist",
+    description: "A free checklist for starting client projects cleanly.",
+    href: "/resources/checklists/project-kickoff-checklist",
+  },
+  {
+    label: "Project timeline estimator",
+    description: "Estimate delivery timelines before you commit to a date.",
+    href: "/tools/project-timeline-estimator",
+  },
   {
     label: "All Features",
     description: "See everything Sarion includes for running client work end to end.",

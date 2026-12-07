@@ -7,6 +7,7 @@ import { PostGrid } from "@/components/blog/post-grid";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema } from "@/lib/seo/schema";
 import { getPostsByAuthor } from "@/lib/blog/posts";
+import { paginatedMetadata, resolveArchivePage } from "@/lib/blog/pagination";
 import { AUTHORS, getAuthorById } from "@/content/authors/authors";
 
 export function generateStaticParams() {
@@ -15,18 +16,24 @@ export function generateStaticParams() {
 
 export async function generateMetadata({
   params,
+  searchParams,
 }: {
   params: Promise<{ author: string }>;
+  searchParams: Promise<{ page?: string }>;
 }): Promise<Metadata> {
   const { author: id } = await params;
+  const { page } = await searchParams;
   const author = getAuthorById(id);
   if (!author) return {};
 
-  return {
-    title: author.name,
-    description: `Articles written by ${author.name}, ${author.role}.`,
-    alternates: { canonical: `/blog/author/${author.id}` },
-  };
+  return paginatedMetadata(
+    {
+      title: `${author.name} — Articles on Agency Operations`,
+      description: `${author.bio} Articles by ${author.name} (${author.role}).`,
+      path: `/blog/author/${author.id}`,
+    },
+    resolveArchivePage(page, getPostsByAuthor(id).length),
+  );
 }
 
 export default async function AuthorPage({
@@ -42,6 +49,8 @@ export default async function AuthorPage({
   if (!author) notFound();
 
   const posts = getPostsByAuthor(id);
+  const current = resolveArchivePage(page, posts.length);
+  if (current === null) notFound();
   const trail = [
     { name: "Home", path: "/" },
     { name: "Blog", path: "/blog" },
@@ -59,7 +68,7 @@ export default async function AuthorPage({
       </section>
       <section className="mSection">
         <div className="mContainer">
-          <PostGrid posts={posts} page={Number(page ?? 1)} basePath={`/blog/author/${author.id}`} />
+          <PostGrid posts={posts} page={current} basePath={`/blog/author/${author.id}`} />
         </div>
       </section>
     </>

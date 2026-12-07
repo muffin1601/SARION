@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Activity Timeline",
+  title: "Client Activity Timeline: Full History of Projects, Invoices & Notes",
   description:
     "A chronological record of everything that's happened on a client — every project update, invoice, and note — so nothing gets lost when someone's out or a client asks \"what's the status.\"",
   alternates: { canonical: "/features/activity-timeline" },
@@ -63,6 +63,21 @@ const ACTIVITY_FAQ = [
 const FAQ_SCHEMA = faqSchema(ACTIVITY_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Client management software",
+    description: "Keeping every client relationship and its history in one record.",
+    href: "/client-management-software",
+  },
+  {
+    label: "Client communication best practices",
+    description: "Using a shared history to answer \u201cwhat's the status?\u201d fast.",
+    href: "/blog/client-communication-best-practices",
+  },
+  {
+    label: "Meeting notes template",
+    description: "Capture client decisions so they land on the timeline.",
+    href: "/resources/templates/meeting-notes-template",
+  },
   {
     label: "All Features",
     description: "See everything Sarion does in one workspace.",

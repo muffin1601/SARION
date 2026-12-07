@@ -13,7 +13,7 @@ import { INTEGRATIONS } from "@/content/integrations/integrations";
 import styles from "./integrations.module.css";
 
 export const metadata: Metadata = {
-  title: "Integrations",
+  title: "Integrations & API Roadmap",
   description:
     "Sarion's integration roadmap — API, webhooks, Zapier, Slack, and more. See what's coming soon and what's been requested.",
   alternates: { canonical: "/integrations" },

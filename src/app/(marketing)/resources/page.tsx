@@ -8,12 +8,12 @@ import { ResourceCard } from "@/components/resources/resource-card";
 import { ResourceSearch, type ResourceSearchEntry } from "@/components/resources/resource-search";
 import { JsonLd } from "@/components/seo/json-ld";
 import { breadcrumbSchema, itemListSchema } from "@/lib/seo/schema";
-import { RESOURCES } from "@/content/resources/resources";
+import { RESOURCES, getActiveResourceCategorySlugs } from "@/content/resources/resources";
 import { RESOURCE_CATEGORIES } from "@/content/resources/categories";
 import styles from "./resources.module.css";
 
 export const metadata: Metadata = {
-  title: "Resources",
+  title: "Free Agency Templates, Checklists & Guides",
   description:
     "Free templates, checklists, SOPs, and guides for running an agency — proposals, onboarding, invoicing, CRM migration, and more.",
   alternates: { canonical: "/resources" },
@@ -39,6 +39,7 @@ const RELATED_LINKS = [
 
 export default function ResourcesPage() {
   const live = RESOURCES.filter((r) => r.status === "live");
+  const activeCategories = getActiveResourceCategorySlugs();
   const searchIndex: ResourceSearchEntry[] = live.map((r) => ({
     slug: r.slug,
     category: r.category,
@@ -79,7 +80,7 @@ export default function ResourcesPage() {
         <div className="mContainer">
           <SectionHeader align="left" eyebrow="Categories" title="Browse by type" />
           <div className={styles.categoryGrid}>
-            {RESOURCE_CATEGORIES.map((cat) => (
+            {RESOURCE_CATEGORIES.filter((cat) => activeCategories.has(cat.slug)).map((cat) => (
               <Link key={cat.slug} href={`/resources/${cat.slug}`} className={styles.categoryTile}>
                 <p className={styles.categoryName}>{cat.name}</p>
                 <p className={styles.categoryDescription}>{cat.description}</p>

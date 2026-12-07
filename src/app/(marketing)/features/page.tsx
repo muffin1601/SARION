@@ -16,7 +16,7 @@ import { FEATURES_FAQ } from "@/lib/marketing/faq";
 import styles from "./features.module.css";
 
 export const metadata: Metadata = {
-  title: "Features",
+  title: "Sarion Features: Client CRM, Projects, Client Portal & Invoicing",
   description:
     "Client management, projects, invoicing, and branded client portals — everything an agency needs to run client work in one workspace. See what Sarion does.",
   alternates: { canonical: "/features" },

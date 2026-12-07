@@ -6,10 +6,12 @@ import { notFound } from "next/navigation";
 import { BreadcrumbNav } from "@/components/marketing/breadcrumb-nav";
 import { CTASection } from "@/components/marketing/cta-section";
 import { FaqGrid } from "@/components/marketing/faq-grid";
+import { RelatedPages } from "@/components/marketing/related-pages";
 import { SectionHeader } from "@/components/marketing/section-header";
 import { JsonLd } from "@/components/seo/json-ld";
 import { COMMERCIAL_PAGES, getCommercialPage } from "@/content/seo/commercial-pages";
 import { breadcrumbSchema, faqSchema, webPageSchema } from "@/lib/seo/schema";
+import { resolveInternalLinks } from "@/lib/seo/internal-links";
 import styles from "./commercial.module.css";
 
 export function generateStaticParams() {
@@ -64,6 +66,7 @@ export default async function CommercialPage({ params }: { params: Promise<{ com
       <article className={styles.stack}><h2>{page.stackTitle}</h2><p>{page.stackCopy}</p></article>
     </div></section>
     <section className="mSectionTight mSectionAlt"><div className="mContainer"><SectionHeader eyebrow="FAQ" title={`Questions about ${page.primaryKeyword}`} /><FaqGrid items={page.faq} /></div></section>
+    {page.related?.length ? <section className="mSectionTight"><div className="mContainer"><RelatedPages links={resolveInternalLinks(page.related)} /></div></section> : null}
     <CTASection headline="Run client delivery from one connected workspace." />
   </>;
 }

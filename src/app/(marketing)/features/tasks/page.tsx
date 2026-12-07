@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Tasks",
+  title: "Task Checklists for Client Projects: Kickoff to Delivery",
   description:
     "Task checklists scoped to each project, so nothing gets missed between kickoff and delivery — built into Sarion's agency management software.",
   alternates: { canonical: "/features/tasks" },
@@ -65,6 +65,21 @@ const TASKS_FAQ = [
 const FAQ_SCHEMA = faqSchema(TASKS_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Project management for agencies",
+    description: "Projects, tasks, and client context together \u2014 who it suits.",
+    href: "/project-management-for-agencies",
+  },
+  {
+    label: "Agency SOP template",
+    description: "Turn recurring task lists into a documented process.",
+    href: "/resources/sops/agency-sop-template",
+  },
+  {
+    label: "Weekly agency operations checklist",
+    description: "A weekly routine for keeping delivery on track.",
+    href: "/resources/checklists/weekly-agency-operations-checklist",
+  },
   {
     label: "All Features",
     description: "See everything Sarion does in one workspace.",

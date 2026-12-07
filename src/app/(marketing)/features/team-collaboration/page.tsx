@@ -14,7 +14,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/seo/schema";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Team Collaboration",
+  title: "Team Collaboration: Roles, Client Access & Shared Workspace",
   description:
     "Invite your team, give the right people access to the right clients, and work from one shared workspace instead of scattered docs and DMs.",
   alternates: { canonical: "/features/team-collaboration" },
@@ -61,6 +61,21 @@ const TEAM_FAQ = [
 const FAQ_SCHEMA = faqSchema(TEAM_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Agency operations software",
+    description: "Running team, clients, and delivery from one operating workflow.",
+    href: "/agency-operations",
+  },
+  {
+    label: "Team cost calculator",
+    description: "Work out what your team really costs per billable hour.",
+    href: "/tools/team-cost-calculator",
+  },
+  {
+    label: "Client handoff checklist",
+    description: "Hand work between teammates without losing context.",
+    href: "/resources/checklists/client-handoff-checklist",
+  },
   {
     label: "All Features",
     description: "See everything Sarion does in one workspace.",

@@ -15,7 +15,7 @@ import type { HomeFaqItem } from "@/lib/marketing/faq";
 import styles from "../features.module.css";
 
 export const metadata: Metadata = {
-  title: "Client Portal for Agencies",
+  title: "Client Portal Features: Branding, Project Status, Files & Invoices",
   description:
     "A branded space where clients see project status and invoices without emailing you for updates. White-labeled, shareable, and included on every paid plan.",
   alternates: { canonical: "/features/client-portal" },
@@ -67,6 +67,21 @@ const CLIENT_PORTAL_FAQ: HomeFaqItem[] = [
 const FAQ_SCHEMA = faqSchema(CLIENT_PORTAL_FAQ);
 
 const RELATED_LINKS = [
+  {
+    label: "Client portal for agencies",
+    description: "How a branded portal replaces status emails, and who it suits.",
+    href: "/client-portal",
+  },
+  {
+    label: "What is a client portal?",
+    description: "A practical explainer on whether your agency needs one.",
+    href: "/blog/what-is-a-client-portal",
+  },
+  {
+    label: "Client onboarding template",
+    description: "Introduce new clients to their portal from day one.",
+    href: "/resources/templates/client-onboarding-template",
+  },
   {
     label: "All Features",
     description: "See everything else Sarion brings into one agency workspace.",
