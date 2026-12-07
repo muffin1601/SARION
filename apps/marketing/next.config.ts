@@ -9,11 +9,11 @@ const csp = [
   "base-uri 'self'",
   "object-src 'none'",
   "frame-ancestors 'none'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://plausible.io https://www.googletagmanager.com https://*.posthog.com https://analytics.ahrefs.com`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://plausible.io https://www.googletagmanager.com https://*.posthog.com https://analytics.ahrefs.com https://www.clarity.ms https://scripts.clarity.ms`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https:",
   "font-src 'self' data:",
-  "connect-src 'self' https://*.posthog.com https://plausible.io https://www.google-analytics.com https://*.ingest.sentry.io https://*.ahrefs.com",
+  "connect-src 'self' https://*.posthog.com https://plausible.io https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://stats.g.doubleclick.net https://www.googletagmanager.com https://*.clarity.ms https://*.ingest.sentry.io https://*.ahrefs.com",
   "frame-src 'self'",
   "form-action 'self'",
 ].join("; ");
