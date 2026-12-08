@@ -11,6 +11,7 @@ const marketingRoots = [
   "rss.xml",
   "api/contact",
   "api/leads",
+  "portfolio",
 ];
 
 const appRoots = [

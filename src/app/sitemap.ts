@@ -10,6 +10,7 @@ import { INDUSTRIES } from "@/content/solutions/industries";
 import { COMPARISONS } from "@/content/compare/comparisons";
 import { getToolEntries } from "@/content/tools/tools";
 import { COMMERCIAL_PAGES } from "@/content/seo/commercial-pages";
+import { getProjects } from "@/lib/portfolio/projects";
 
 type Route = {
   path: string;
@@ -38,6 +39,9 @@ const STATIC_LASTMOD: Record<string, string> = {
   "/features/activity-timeline": "2026-12-07",
   "/features/tasks": "2026-12-07",
 };
+
+/** Last substantive content edit of the portfolio (Sana Arif). Bump with real content changes. */
+const PORTFOLIO_LASTMOD = "2026-12-08";
 
 const latest = (...dates: (string | Date | undefined)[]) => {
   const times = dates.filter(Boolean).map((d) => new Date(d as string | Date).getTime());
@@ -162,6 +166,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: page.updatedDate,
   }));
 
+  // Personal engineering portfolio, served on the marketing domain.
+  const portfolioRoutes: Route[] = [
+    { path: "/portfolio", changeFrequency: "monthly", priority: 0.6, lastModified: PORTFOLIO_LASTMOD },
+    { path: "/portfolio/projects", changeFrequency: "monthly", priority: 0.5, lastModified: PORTFOLIO_LASTMOD },
+    { path: "/portfolio/resume", changeFrequency: "monthly", priority: 0.4, lastModified: PORTFOLIO_LASTMOD },
+    ...getProjects().map((p) => ({
+      path: `/portfolio/projects/${p.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.4,
+      lastModified: PORTFOLIO_LASTMOD,
+    })),
+  ];
+
   const routes = [
     ...staticRoutes,
     ...commercialRoutes,
@@ -173,6 +190,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...solutionRoutes,
     ...comparisonRoutes,
     ...toolRoutes,
+    ...portfolioRoutes,
   ];
 
   return routes.map((r) => ({

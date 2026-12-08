@@ -1,0 +1,192 @@
+.page {
+  padding-block: var(--m-space-7) var(--m-space-9);
+}
+.head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--m-space-5);
+  margin-bottom: var(--m-space-6);
+}
+.title {
+  margin-top: var(--m-space-4) !important;
+  font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem);
+}
+.lede {
+  margin-top: var(--m-space-2) !important;
+  color: var(--m-fg-muted);
+}
+.updated {
+  margin-top: 6px !important;
+  font-size: var(--m-text-xs);
+  color: var(--m-fg-subtle);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--m-space-3);
+}
+.print {
+  border: 1px solid var(--m-border) !important;
+}
+.missing {
+  display: grid;
+  justify-items: start;
+  gap: var(--m-space-3);
+  max-width: 420px;
+  padding: var(--m-space-4) var(--m-space-5);
+  border: 1px solid var(--m-border);
+  border-left: 3px solid var(--m-warning);
+  border-radius: var(--m-radius);
+  background: var(--m-card);
+  font-size: var(--m-text-sm);
+  color: var(--m-fg-muted);
+}
+
+/* Paper — CV rendition */
+.paper {
+  max-width: 860px;
+  margin-inline: auto;
+  padding: clamp(24px, 5vw, 56px);
+  border: 1px solid var(--m-border);
+  border-radius: var(--m-radius);
+  background: var(--m-card);
+  box-shadow: var(--m-shadow);
+  color: var(--m-fg);
+  font-size: var(--m-text-sm);
+  line-height: 1.6;
+}
+.paperHead {
+  text-align: center;
+  padding-bottom: var(--m-space-4);
+  border-bottom: 2px solid var(--m-fg);
+}
+.paperName {
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.paperRole {
+  margin-top: 6px !important;
+  font-weight: 600;
+  color: var(--m-fg-muted);
+}
+.paperContact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 14px;
+  margin-top: 8px !important;
+  font-size: var(--m-text-xs);
+  color: var(--m-fg-muted);
+}
+.paperContact a {
+  color: var(--m-primary) !important;
+  overflow-wrap: anywhere;
+}
+
+.block {
+  margin-top: var(--m-space-5);
+}
+.block h3 {
+  margin-bottom: var(--m-space-3) !important;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--m-border);
+  font-family: var(--font-sans), system-ui, sans-serif !important;
+  font-size: 0.8rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.block p {
+  color: var(--m-fg-muted);
+}
+.skills {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+}
+.skills > div {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: var(--m-space-3);
+}
+.skills dt {
+  font-weight: 600;
+}
+.skills dd {
+  margin: 0;
+  color: var(--m-fg-muted);
+}
+.job + .job {
+  margin-top: var(--m-space-4);
+}
+.jobHead {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--m-space-4);
+  flex-wrap: wrap;
+}
+.jobHead p {
+  color: var(--m-fg) !important;
+}
+.jobDates {
+  font-size: var(--m-text-xs);
+  color: var(--m-fg-muted) !important;
+  white-space: nowrap;
+}
+.job ul,
+.projects {
+  display: grid;
+  gap: 4px;
+  margin: 6px 0 0;
+  padding-left: 18px;
+  color: var(--m-fg-muted);
+}
+.projects a {
+  color: var(--m-fg) !important;
+}
+.projects a:hover {
+  text-decoration: underline !important;
+}
+
+.back {
+  display: flex;
+  justify-content: center;
+  gap: var(--m-space-5);
+  margin-top: var(--m-space-7);
+}
+
+@media (max-width: 560px) {
+  .skills > div {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .actions > * {
+    flex: 1 1 100%;
+  }
+}
+
+@media print {
+  .head,
+  .back {
+    display: none;
+  }
+  .page {
+    padding: 0;
+  }
+  .paper {
+    max-width: none;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    background: #fff;
+    color: #000;
+    font-size: 10.5pt;
+  }
+  .paper * {
+    color: #000 !important;
+  }
+}

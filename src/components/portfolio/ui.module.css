@@ -1,0 +1,207 @@
+/* Shared portfolio atoms. Built only from the Sarion --m-* tokens. */
+
+.section {
+  padding-block: var(--m-space-9);
+  scroll-margin-top: 72px;
+}
+.sectionTight {
+  padding-block: var(--m-space-8);
+  scroll-margin-top: 72px;
+}
+.sectionAlt {
+  background: var(--m-bg-elev);
+  border-block: 1px solid var(--m-border);
+}
+
+/* Editorial section heading: small index label, serif title, optional lede. */
+.heading {
+  display: grid;
+  gap: var(--m-space-3);
+  margin-bottom: var(--m-space-7);
+  max-width: 720px;
+}
+.headingRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--m-space-5);
+  flex-wrap: wrap;
+  margin-bottom: var(--m-space-7);
+}
+.headingRow .heading {
+  margin-bottom: 0;
+}
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--m-space-3);
+  font-size: var(--m-text-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--m-primary);
+}
+.kicker::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--m-primary);
+}
+.title {
+  font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem);
+}
+.lede {
+  font-size: var(--m-text-lg);
+  color: var(--m-fg-muted);
+  line-height: 1.55;
+}
+
+/* Technology badges — quiet, monochrome, readable. */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding-inline: 9px;
+  border: 1px solid var(--m-border);
+  border-radius: var(--m-radius);
+  background: var(--m-card);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--m-fg-muted);
+  white-space: nowrap;
+}
+.badgeStrong {
+  color: var(--m-fg);
+  border-color: var(--m-border-strong);
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--m-text-sm);
+  font-weight: 600;
+  color: var(--m-primary) !important;
+}
+.textLink:hover {
+  color: var(--m-primary-hover) !important;
+}
+.textLink svg {
+  transition: transform 0.15s ease;
+}
+.textLink:hover svg {
+  transform: translateX(2px);
+}
+
+/* --- Screenshot frame + neutral placeholder ------------------------------ */
+.frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--m-border);
+  border-radius: var(--m-radius);
+  background: var(--m-bg-elev);
+}
+.frameChrome {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  padding-inline: 10px;
+  border-bottom: 1px solid var(--m-border);
+  background: var(--m-card);
+}
+.frameDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--m-border-strong);
+}
+.frameLabel {
+  margin-left: 8px;
+  font-size: 0.72rem;
+  color: var(--m-fg-subtle);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.media {
+  position: relative;
+  width: 100%;
+}
+.img {
+  object-fit: cover;
+  object-position: top center;
+}
+.imgContain {
+  object-fit: contain;
+  object-position: center;
+}
+.imgDark {
+  display: none;
+}
+:global(html.dark) .hasDark .imgLight {
+  display: none;
+}
+:global(html.dark) .hasDark .imgDark {
+  display: block;
+}
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: var(--m-space-4);
+  text-align: center;
+  background-color: var(--m-bg-elev);
+  background-image:
+    linear-gradient(var(--m-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--m-border) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: -1px -1px;
+}
+.placeholderInner {
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  padding: 10px 14px;
+  background: var(--m-card);
+  border: 1px solid var(--m-border);
+  border-radius: var(--m-radius);
+  max-width: 90%;
+}
+.placeholderIcon {
+  color: var(--m-fg-subtle);
+}
+.placeholderModule {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--m-primary);
+}
+.placeholderTitle {
+  font-size: var(--m-text-sm);
+  font-weight: 600;
+  color: var(--m-fg);
+}
+.placeholderNote {
+  font-size: 0.72rem;
+  color: var(--m-fg-subtle);
+}
+.compact .placeholderTitle,
+.compact .placeholderNote {
+  display: none;
+}

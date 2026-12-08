@@ -1,0 +1,71 @@
+.footer {
+  border-top: 1px solid var(--m-border);
+  background: var(--m-bg-elev);
+}
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--m-space-5);
+  flex-wrap: wrap;
+  padding-block: var(--m-space-7) var(--m-space-5);
+}
+.name {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: var(--m-text-xl);
+  font-weight: 600;
+  color: var(--m-fg);
+}
+.role {
+  font-size: var(--m-text-sm);
+  color: var(--m-fg-muted);
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--m-space-2) var(--m-space-5);
+  font-size: var(--m-text-sm);
+}
+.links a {
+  color: var(--m-fg-muted);
+  transition: color 0.15s ease;
+}
+.links a:hover {
+  color: var(--m-fg);
+}
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--m-space-4);
+  padding-block: var(--m-space-4) var(--m-space-6);
+  border-top: 1px solid var(--m-border);
+  font-size: var(--m-text-xs);
+  color: var(--m-fg-subtle);
+}
+.sarion {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--m-fg-subtle);
+}
+.logoLight,
+.logoDark {
+  height: 22px;
+  width: auto;
+}
+.logoDark {
+  display: none;
+}
+:global(html.dark) .logoLight {
+  display: none;
+}
+:global(html.dark) .logoDark {
+  display: block;
+}
+
+@media print {
+  .footer {
+    display: none;
+  }
+}
