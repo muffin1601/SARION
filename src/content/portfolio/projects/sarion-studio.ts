@@ -132,7 +132,7 @@ export const sarionStudio: Project = {
     "AI & Media": ["Whisper", "Google Gemini", "Remotion"],
   },
   metrics: [],
-  related: ["ai-knowledge-copilot", "sarion", "product-customizer"],
+  related: ["sarion", "product-customizer", "sarion-os"],
   screenshots: [
     shot(
       {
@@ -146,19 +146,6 @@ export const sarionStudio: Project = {
         essential: true,
         page: "Remotion preview / rendered frame",
         mustShow: ["Themed frame", "Word-level captions"],
-      },
-      C,
-    ),
-    shot(
-      {
-        id: "transcript",
-        file: "transcript.webp",
-        title: "Transcript with timestamps",
-        description: "Word-level timestamps and scene labels.",
-        order: 2,
-        module: "Transcription",
-        page: "Transcript / scene output",
-        mustShow: ["Words with timestamps", "Scene labels"],
       },
       C,
     ),

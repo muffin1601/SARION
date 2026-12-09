@@ -264,7 +264,7 @@ export const sarion: Project = {
     { value: "2", label: "Independently deployed applications", scope: "Marketing + SaaS app" },
     { value: "9", label: "Core product modules", scope: "Sarion workspace" },
   ],
-  related: ["sarion-os", "enterprise-erp", "ai-knowledge-copilot"],
+  related: ["sarion-os", "enterprise-erp", "sarion-studio"],
   screenshots: [
     shot(
       {
@@ -377,6 +377,19 @@ export const sarion: Project = {
         module: "Invoicing & recurring billing",
         page: "/recurring/[id]",
         mustShow: ["Schedule", "Generated invoices per cycle"],
+      },
+      C,
+    ),
+    shot(
+      {
+        id: "subscription",
+        file: "subscription.webp",
+        title: "New subscription",
+        description: "Recurring billing setup with auto-invoice and reminders.",
+        order: 9,
+        module: "Recurring billing",
+        page: "New subscription",
+        mustShow: ["Billing schedule"],
       },
       C,
     ),

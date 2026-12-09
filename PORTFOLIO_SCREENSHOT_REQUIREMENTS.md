@@ -21,7 +21,7 @@ Use a sanitized demo/staging dataset. Before capturing, remove or replace:
 - Internal URLs, hostnames, environment banners, browser bookmarks/extensions and OS notifications
 - API keys, tokens, database names or anything shown in developer tools
 
-## Status: 43 screenshots configured, 6 present, 20 essential missing
+## Status: 43 screenshots configured, 43 present, 0 essential missing
 
 | Project | File | Essential | Present |
 |---|---|---|---|
@@ -31,43 +31,43 @@ Use a sanitized demo/staging dataset. Before capturing, remove or replace:
 | Sarion | `sarion/invoices.webp` | Yes | ✅ |
 | Sarion | `sarion/portal.webp` | Optional | ✅ |
 | Sarion | `sarion/team.webp` | Optional | ✅ |
-| Sarion | `sarion/automations.webp` | Optional | — |
-| Sarion | `sarion/recurring.webp` | Optional | — |
-| Enterprise ERP | `enterprise-erp/dashboard.webp` | Yes | — |
-| Enterprise ERP | `enterprise-erp/projects.webp` | Yes | — |
-| Enterprise ERP | `enterprise-erp/purchase-order.webp` | Yes | — |
-| Enterprise ERP | `enterprise-erp/inventory.webp` | Yes | — |
-| Enterprise ERP | `enterprise-erp/running-bill.webp` | Optional | — |
-| Enterprise ERP | `enterprise-erp/permissions.webp` | Optional | — |
-| Enterprise CRM | `enterprise-crm/leads.webp` | Yes | — |
-| Enterprise CRM | `enterprise-crm/pipeline.webp` | Yes | — |
-| Enterprise CRM | `enterprise-crm/quotation.webp` | Yes | — |
-| Enterprise CRM | `enterprise-crm/reports.webp` | Optional | — |
-| GPS Field Operations | `field-operations/visit-mobile.webp` | Yes | — |
-| GPS Field Operations | `field-operations/route.webp` | Yes | — |
-| GPS Field Operations | `field-operations/claims.webp` | Yes | — |
-| GPS Field Operations | `field-operations/offline-mobile.webp` | Optional | — |
-| GPS Field Operations | `field-operations/review.webp` | Optional | — |
-| Commerce & Financial Pricing | `commerce-pricing/pricing.webp` | Yes | — |
-| Commerce & Financial Pricing | `commerce-pricing/quotation.webp` | Yes | — |
-| Commerce & Financial Pricing | `commerce-pricing/storefront.webp` | Optional | — |
-| Commerce & Financial Pricing | `commerce-pricing/ingestion.webp` | Optional | — |
-| AI Knowledge Copilot | `ai-knowledge-copilot/chat.webp` | Yes | — |
-| AI Knowledge Copilot | `ai-knowledge-copilot/documents.webp` | Yes | — |
-| AI Knowledge Copilot | `ai-knowledge-copilot/audit.webp` | Optional | — |
-| Commerce & Order Management | `commerce-platform/admin.webp` | Yes | — |
-| Commerce & Order Management | `commerce-platform/orders.webp` | Yes | — |
-| Commerce & Order Management | `commerce-platform/products.webp` | Optional | — |
-| Commerce & Order Management | `commerce-platform/storefront.webp` | Optional | — |
-| Sarion Studio | `sarion-studio/render.webp` | Yes | — |
-| Sarion Studio | `sarion-studio/transcript.webp` | Optional | — |
-| Sarion OS | `sarion-os/dashboard.webp` | Yes | — |
-| Sarion OS | `sarion-os/tasks.webp` | Optional | — |
-| Sarion OS | `sarion-os/permissions.webp` | Optional | — |
-| Sarion Stays | `sarion-stays/calendar.webp` | Yes | — |
-| Sarion Stays | `sarion-stays/properties.webp` | Optional | — |
-| Product Customizer | `product-customizer/editor.webp` | Yes | — |
-| Product Customizer | `product-customizer/preview.webp` | Optional | — |
+| Sarion | `sarion/automations.webp` | Optional | ✅ |
+| Sarion | `sarion/recurring.webp` | Optional | ✅ |
+| Sarion | `sarion/subscription.webp` | Optional | ✅ |
+| Enterprise ERP | `enterprise-erp/dashboard.webp` | Yes | ✅ |
+| Enterprise ERP | `enterprise-erp/projects.webp` | Yes | ✅ |
+| Enterprise ERP | `enterprise-erp/purchase-order.webp` | Yes | ✅ |
+| Enterprise ERP | `enterprise-erp/inventory.webp` | Yes | ✅ |
+| Enterprise ERP | `enterprise-erp/running-bill.webp` | Optional | ✅ |
+| Enterprise ERP | `enterprise-erp/permissions.webp` | Optional | ✅ |
+| Enterprise ERP | `enterprise-erp/project-financials.webp` | Optional | ✅ |
+| Enterprise ERP | `enterprise-erp/purchase-order-detail.webp` | Optional | ✅ |
+| Enterprise ERP | `enterprise-erp/reports.webp` | Optional | ✅ |
+| Enterprise CRM | `enterprise-crm/leads.webp` | Yes | ✅ |
+| Enterprise CRM | `enterprise-crm/pipeline.webp` | Yes | ✅ |
+| Enterprise CRM | `enterprise-crm/quotation.webp` | Yes | ✅ |
+| Enterprise CRM | `enterprise-crm/reports.webp` | Optional | ✅ |
+| Enterprise CRM | `enterprise-crm/followups.webp` | Optional | ✅ |
+| GPS Field Operations | `field-operations/visit-mobile.webp` | Yes | ✅ |
+| GPS Field Operations | `field-operations/route.webp` | Yes | ✅ |
+| GPS Field Operations | `field-operations/claims.webp` | Yes | ✅ |
+| GPS Field Operations | `field-operations/log-mobile.webp` | Optional | ✅ |
+| GPS Field Operations | `field-operations/review.webp` | Optional | ✅ |
+| Commerce & Financial Pricing | `commerce-pricing/pricing.webp` | Yes | ✅ |
+| Commerce & Financial Pricing | `commerce-pricing/quotation.webp` | Yes | ✅ |
+| Commerce & Financial Pricing | `commerce-pricing/storefront.webp` | Optional | ✅ |
+| Commerce & Financial Pricing | `commerce-pricing/ingestion.webp` | Optional | ✅ |
+| Commerce & Order Management | `commerce-platform/admin.webp` | Yes | ✅ |
+| Commerce & Order Management | `commerce-platform/orders.webp` | Yes | ✅ |
+| Commerce & Order Management | `commerce-platform/products.webp` | Optional | ✅ |
+| Commerce & Order Management | `commerce-platform/storefront.webp` | Optional | ✅ |
+| Sarion Studio | `sarion-studio/render.webp` | Yes | ✅ |
+| Sarion OS | `sarion-os/dashboard.webp` | Yes | ✅ |
+| Sarion OS | `sarion-os/tasks.webp` | Optional | ✅ |
+| Sarion OS | `sarion-os/permissions.webp` | Optional | ✅ |
+| Sarion Stays | `sarion-stays/calendar.webp` | Yes | ✅ |
+| Sarion Stays | `sarion-stays/properties.webp` | Optional | ✅ |
+| Product Customizer | `product-customizer/editor.webp` | Yes | ✅ |
 
 ## Sarion: Multi-Tenant SaaS Platform
 
@@ -139,7 +139,7 @@ Folder: `public/portfolio/projects/sarion/` · Case study: `/portfolio/projects/
 - **Alt text (configured):** Team — Team members, roles and invitations.
 - **Dark variant:** `team-dark.webp`
 
-### `automations.webp` — Automation builder
+### `automations.webp` — Automation builder ✅
 
 - **Capture:** /automations/new
 - **Must be visible:** Trigger selector; Conditions; Action steps
@@ -149,7 +149,7 @@ Folder: `public/portfolio/projects/sarion/` · Case study: `/portfolio/projects/
 - **Priority:** Optional
 - **Alt text (configured):** Automation builder — Trigger, conditions and actions for a workflow rule.
 
-### `recurring.webp` — Recurring billing
+### `recurring.webp` — Recurring billing ✅
 
 - **Capture:** /recurring/[id]
 - **Must be visible:** Schedule; Generated invoices per cycle
@@ -159,11 +159,21 @@ Folder: `public/portfolio/projects/sarion/` · Case study: `/portfolio/projects/
 - **Priority:** Optional
 - **Alt text (configured):** Recurring billing — Subscription schedule with generated billing cycles.
 
+### `subscription.webp` — New subscription ✅
+
+- **Capture:** New subscription
+- **Must be visible:** Billing schedule
+- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
+- **Purpose:** Recurring billing setup with auto-invoice and reminders.
+- **Appears in:** Case-study gallery
+- **Priority:** Optional
+- **Alt text (configured):** New subscription — Recurring billing setup with auto-invoice and reminders.
+
 ## Enterprise Resource Planning & Operations System
 
 Folder: `public/portfolio/projects/enterprise-erp/` · Case study: `/portfolio/projects/enterprise-erp` · **Private company system — sanitize everything**
 
-### `dashboard.webp` — Operations dashboard
+### `dashboard.webp` — Operations dashboard ✅
 
 - **Capture:** ERP home / dashboard
 - **Must be visible:** Module navigation; Summary panels
@@ -174,7 +184,7 @@ Folder: `public/portfolio/projects/enterprise-erp/` · Case study: `/portfolio/p
 - **Alt text (configured):** Operations dashboard — Overview of projects, procurement and stock.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `projects.webp` — Project management
+### `projects.webp` — Project management ✅
 
 - **Capture:** Projects list or project detail
 - **Must be visible:** Project list; Status; Material requirements
@@ -185,7 +195,7 @@ Folder: `public/portfolio/projects/enterprise-erp/` · Case study: `/portfolio/p
 - **Alt text (configured):** Project management — Project list with status and material planning.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `purchase-order.webp` — Purchase order
+### `purchase-order.webp` — Purchase order ✅
 
 - **Capture:** Purchase order detail
 - **Must be visible:** Line items; Approval/receipt status
@@ -196,7 +206,7 @@ Folder: `public/portfolio/projects/enterprise-erp/` · Case study: `/portfolio/p
 - **Alt text (configured):** Purchase order — Purchase order with line items and receipt status.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `inventory.webp` — Stock ledger
+### `inventory.webp` — Stock ledger ✅
 
 - **Capture:** Inventory / stock ledger
 - **Must be visible:** Movement history; Running balance
@@ -207,7 +217,7 @@ Folder: `public/portfolio/projects/enterprise-erp/` · Case study: `/portfolio/p
 - **Alt text (configured):** Stock ledger — Inventory movements that make up a stock position.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `running-bill.webp` — Running bill
+### `running-bill.webp` — Running bill ✅
 
 - **Capture:** Running bill detail
 - **Must be visible:** Bill items; Cumulative progress
@@ -218,7 +228,7 @@ Folder: `public/portfolio/projects/enterprise-erp/` · Case study: `/portfolio/p
 - **Alt text (configured):** Running bill — Progressive project billing.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `permissions.webp` — Role permissions
+### `permissions.webp` — Role permissions ✅
 
 - **Capture:** Roles & permissions settings
 - **Must be visible:** Permission matrix or list; Role names
@@ -229,11 +239,44 @@ Folder: `public/portfolio/projects/enterprise-erp/` · Case study: `/portfolio/p
 - **Alt text (configured):** Role permissions — Permission keys grouped by role.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
+### `project-financials.webp` — Project financials ✅
+
+- **Capture:** Project detail
+- **Must be visible:** Money position; Material status
+- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
+- **Purpose:** Client and supplier money position for a project.
+- **Appears in:** Case-study gallery
+- **Priority:** Optional
+- **Alt text (configured):** Project financials — Client and supplier money position for a project.
+- **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
+
+### `purchase-order-detail.webp` — Purchase order detail ✅
+
+- **Capture:** Purchase order detail
+- **Must be visible:** Receipt status; Financial summary
+- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
+- **Purpose:** Receipt status, financial summary and related documents.
+- **Appears in:** Case-study gallery
+- **Priority:** Optional
+- **Alt text (configured):** Purchase order detail — Receipt status, financial summary and related documents.
+- **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
+
+### `reports.webp` — Reports ✅
+
+- **Capture:** Reports
+- **Must be visible:** Report list
+- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
+- **Purpose:** Commercial reports exportable to CSV.
+- **Appears in:** Case-study gallery
+- **Priority:** Optional
+- **Alt text (configured):** Reports — Commercial reports exportable to CSV.
+- **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
+
 ## Enterprise CRM & Sales Automation System
 
 Folder: `public/portfolio/projects/enterprise-crm/` · Case study: `/portfolio/projects/enterprise-crm` · **Private company system — sanitize everything**
 
-### `leads.webp` — Lead management
+### `leads.webp` — Lead management ✅
 
 - **Capture:** Leads list
 - **Must be visible:** Lead table; Source; Stage; Assignee
@@ -244,7 +287,7 @@ Folder: `public/portfolio/projects/enterprise-crm/` · Case study: `/portfolio/p
 - **Alt text (configured):** Lead management — Lead list with source, stage and owner.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks; Lead names, phone numbers and company names
 
-### `pipeline.webp` — Sales pipeline
+### `pipeline.webp` — Sales pipeline ✅
 
 - **Capture:** Pipeline / follow-ups
 - **Must be visible:** Stage columns or filters; Follow-up dates
@@ -255,7 +298,7 @@ Folder: `public/portfolio/projects/enterprise-crm/` · Case study: `/portfolio/p
 - **Alt text (configured):** Sales pipeline — Pipeline stages with follow-up status.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `quotation.webp` — Quotation
+### `quotation.webp` — Quotation ✅
 
 - **Capture:** Quotation detail or builder
 - **Must be visible:** Line items; Tax breakdown
@@ -266,7 +309,7 @@ Folder: `public/portfolio/projects/enterprise-crm/` · Case study: `/portfolio/p
 - **Alt text (configured):** Quotation — Quotation with line items and GST.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `reports.webp` — Reports
+### `reports.webp` — Reports ✅
 
 - **Capture:** Reports / analytics
 - **Must be visible:** Charts or summary tables
@@ -277,11 +320,22 @@ Folder: `public/portfolio/projects/enterprise-crm/` · Case study: `/portfolio/p
 - **Alt text (configured):** Reports — Sales and pipeline reporting.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
+### `followups.webp` — Follow-ups ✅
+
+- **Capture:** Today's follow-ups
+- **Must be visible:** Follow-up queue
+- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
+- **Purpose:** Due and upcoming lead follow-ups.
+- **Appears in:** Case-study gallery
+- **Priority:** Optional
+- **Alt text (configured):** Follow-ups — Due and upcoming lead follow-ups.
+- **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
+
 ## GPS-Based Field Operations & Expense Management System
 
 Folder: `public/portfolio/projects/field-operations/` · Case study: `/portfolio/projects/field-operations` · **Private company system — sanitize everything**
 
-### `visit-mobile.webp` — Site visit capture
+### `visit-mobile.webp` — Site visit capture ✅
 
 - **Capture:** Mobile: new site visit
 - **Must be visible:** GPS status; Geofence result; Submit action
@@ -292,7 +346,7 @@ Folder: `public/portfolio/projects/field-operations/` · Case study: `/portfolio
 - **Alt text (configured):** Site visit capture — Mobile visit capture with GPS verification.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks; Real coordinates and site names
 
-### `route.webp` — Route verification
+### `route.webp` — Route verification ✅
 
 - **Capture:** Route / trip detail
 - **Must be visible:** Map with route; Computed road distance
@@ -303,7 +357,7 @@ Folder: `public/portfolio/projects/field-operations/` · Case study: `/portfolio
 - **Alt text (configured):** Route verification — Verified road route and distance for a trip.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks; Employee home locations and real addresses
 
-### `claims.webp` — Reimbursement claims
+### `claims.webp` — Reimbursement claims ✅
 
 - **Capture:** Claims list
 - **Must be visible:** Distance; Calculated amount; Status
@@ -314,18 +368,18 @@ Folder: `public/portfolio/projects/field-operations/` · Case study: `/portfolio
 - **Alt text (configured):** Reimbursement claims — Claims with verified distance and computed amount.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `offline-mobile.webp` — Offline mode
+### `log-mobile.webp` — Log a visit ✅
 
-- **Capture:** Mobile: offline / sync queue
-- **Must be visible:** Offline indicator; Pending sync items
+- **Capture:** Mobile: log a visit
+- **Must be visible:** Location selection; Transport mode
 - **Viewport:** 390 × 844 (mobile) · **Aspect ratio:** 9:16
-- **Purpose:** Queued records waiting to synchronize.
-- **Appears in:** Case-study gallery and the “Offline sync” module card
+- **Purpose:** Mobile location selection, GPS capture and transport mode.
+- **Appears in:** Case-study gallery
 - **Priority:** Optional
-- **Alt text (configured):** Offline mode — Queued records waiting to synchronize.
+- **Alt text (configured):** Log a visit — Mobile location selection, GPS capture and transport mode.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `review.webp` — Admin review
+### `review.webp` — Admin review ✅
 
 - **Capture:** Admin review queue
 - **Must be visible:** Claim details; Approve/reject actions
@@ -340,7 +394,7 @@ Folder: `public/portfolio/projects/field-operations/` · Case study: `/portfolio
 
 Folder: `public/portfolio/projects/commerce-pricing/` · Case study: `/portfolio/projects/commerce-pricing` · **Private company system — sanitize everything**
 
-### `pricing.webp` — Pricing breakdown
+### `pricing.webp` — Pricing breakdown ✅
 
 - **Capture:** Product pricing / cost breakdown
 - **Must be visible:** Each cost component; Margin; Tax; Final price
@@ -351,7 +405,7 @@ Folder: `public/portfolio/projects/commerce-pricing/` · Case study: `/portfolio
 - **Alt text (configured):** Pricing breakdown — Landed-cost build-up from supplier cost to sell price.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks; Real supplier costs and margins — use sample values
 
-### `quotation.webp` — B2B quotation
+### `quotation.webp` — B2B quotation ✅
 
 - **Capture:** Quotation builder or PDF
 - **Must be visible:** Line items; Totals and tax
@@ -362,7 +416,7 @@ Folder: `public/portfolio/projects/commerce-pricing/` · Case study: `/portfolio
 - **Alt text (configured):** B2B quotation — Quotation priced from the engine.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `storefront.webp` — B2C checkout
+### `storefront.webp` — B2C checkout ✅
 
 - **Capture:** Cart / checkout
 - **Must be visible:** Cart; Price summary
@@ -373,7 +427,7 @@ Folder: `public/portfolio/projects/commerce-pricing/` · Case study: `/portfolio
 - **Alt text (configured):** B2C checkout — Customer checkout flow.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `ingestion.webp` — PDF/OCR ingestion
+### `ingestion.webp` — PDF/OCR ingestion ✅
 
 - **Capture:** Product import / OCR review
 - **Must be visible:** Source document; Extracted fields
@@ -384,46 +438,11 @@ Folder: `public/portfolio/projects/commerce-pricing/` · Case study: `/portfolio
 - **Alt text (configured):** PDF/OCR ingestion — Extracted product data awaiting review.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks; Supplier names and supplier price lists
 
-## AI-Powered Knowledge Management System
-
-Folder: `public/portfolio/projects/ai-knowledge-copilot/` · Case study: `/portfolio/projects/ai-knowledge-copilot`
-
-### `chat.webp` — Chat with documents
-
-- **Capture:** Workspace chat
-- **Must be visible:** Question; Streamed answer; Source references if shown
-- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
-- **Purpose:** Streaming answer grounded in retrieved workspace documents.
-- **Appears in:** Project card thumbnail (home + /portfolio/projects) and case-study hero
-- **Priority:** Essential
-- **Alt text (configured):** Chat with documents — Streaming answer grounded in retrieved workspace documents.
-- **Remove / sanitize:** Any private document content — use public sample documents
-
-### `documents.webp` — Document library
-
-- **Capture:** Documents / upload
-- **Must be visible:** Document list; Processing status
-- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
-- **Purpose:** Uploaded documents and ingestion status.
-- **Appears in:** Case-study gallery and the “Document ingestion” module card
-- **Priority:** Essential
-- **Alt text (configured):** Document library — Uploaded documents and ingestion status.
-
-### `audit.webp` — Audit log
-
-- **Capture:** Audit log
-- **Must be visible:** Actions; Actor; Timestamp
-- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
-- **Purpose:** Audit trail of workspace actions.
-- **Appears in:** Case-study gallery and the “Access & audit” module card
-- **Priority:** Optional
-- **Alt text (configured):** Audit log — Audit trail of workspace actions.
-
 ## E-Commerce & Order Management Platform
 
 Folder: `public/portfolio/projects/commerce-platform/` · Case study: `/portfolio/projects/commerce-platform` · **Private company system — sanitize everything**
 
-### `admin.webp` — Admin dashboard
+### `admin.webp` — Admin dashboard ✅
 
 - **Capture:** Admin dashboard
 - **Must be visible:** Order summary; Navigation to modules
@@ -434,7 +453,7 @@ Folder: `public/portfolio/projects/commerce-platform/` · Case study: `/portfoli
 - **Alt text (configured):** Admin dashboard — Back-office overview of orders and inventory.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `orders.webp` — Order management
+### `orders.webp` — Order management ✅
 
 - **Capture:** Orders list
 - **Must be visible:** Order status; Payment status
@@ -445,7 +464,7 @@ Folder: `public/portfolio/projects/commerce-platform/` · Case study: `/portfoli
 - **Alt text (configured):** Order management — Order list with payment and fulfilment status.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks; Customer names and addresses
 
-### `products.webp` — Product & inventory
+### `products.webp` — Product & inventory ✅
 
 - **Capture:** Product edit
 - **Must be visible:** Quantity tiers; Stock level
@@ -456,7 +475,7 @@ Folder: `public/portfolio/projects/commerce-platform/` · Case study: `/portfoli
 - **Alt text (configured):** Product & inventory — Product editor with tier pricing and stock.
 - **Remove / sanitize:** Company, customer, supplier and employee names (use sanitized demo data); Prices, quantities, invoice values and any real financial figures; Email addresses, phone numbers, GST/tax IDs and street addresses; Internal URLs, hostnames, environment banners and browser bookmarks
 
-### `storefront.webp` — Storefront
+### `storefront.webp` — Storefront ✅
 
 - **Capture:** Product page
 - **Must be visible:** Tier pricing display; Add to cart
@@ -471,7 +490,7 @@ Folder: `public/portfolio/projects/commerce-platform/` · Case study: `/portfoli
 
 Folder: `public/portfolio/projects/sarion-studio/` · Case study: `/portfolio/projects/sarion-studio`
 
-### `render.webp` — Rendered composition
+### `render.webp` — Rendered composition ✅
 
 - **Capture:** Remotion preview / rendered frame
 - **Must be visible:** Themed frame; Word-level captions
@@ -481,21 +500,11 @@ Folder: `public/portfolio/projects/sarion-studio/` · Case study: `/portfolio/pr
 - **Priority:** Essential
 - **Alt text (configured):** Rendered composition — Remotion composition with themed captions.
 
-### `transcript.webp` — Transcript with timestamps
-
-- **Capture:** Transcript / scene output
-- **Must be visible:** Words with timestamps; Scene labels
-- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
-- **Purpose:** Word-level timestamps and scene labels.
-- **Appears in:** Case-study gallery and the “Transcription” module card
-- **Priority:** Optional
-- **Alt text (configured):** Transcript with timestamps — Word-level timestamps and scene labels.
-
 ## Sarion OS: Team Operations Platform
 
 Folder: `public/portfolio/projects/sarion-os/` · Case study: `/portfolio/projects/sarion-os`
 
-### `dashboard.webp` — Operations dashboard
+### `dashboard.webp` — Operations dashboard ✅
 
 - **Capture:** Dashboard
 - **Must be visible:** Targets; Tasks; Meetings
@@ -505,17 +514,17 @@ Folder: `public/portfolio/projects/sarion-os/` · Case study: `/portfolio/projec
 - **Priority:** Essential
 - **Alt text (configured):** Operations dashboard — Team targets, tasks and upcoming meetings.
 
-### `tasks.webp` — Tasks
+### `tasks.webp` — Team pulse ✅
 
 - **Capture:** Tasks
 - **Must be visible:** Tasks; Assignees; Status
 - **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
-- **Purpose:** Team task board with assignment.
+- **Purpose:** Team capacity, progress and recent activity.
 - **Appears in:** Case-study gallery and the “Teams & tasks” module card
 - **Priority:** Optional
-- **Alt text (configured):** Tasks — Team task board with assignment.
+- **Alt text (configured):** Team pulse — Team capacity, progress and recent activity.
 
-### `permissions.webp` — Permissions
+### `permissions.webp` — Permissions ✅
 
 - **Capture:** Settings / roles
 - **Must be visible:** Roles; Permissions
@@ -529,7 +538,7 @@ Folder: `public/portfolio/projects/sarion-os/` · Case study: `/portfolio/projec
 
 Folder: `public/portfolio/projects/sarion-stays/` · Case study: `/portfolio/projects/sarion-stays`
 
-### `calendar.webp` — Availability calendar
+### `calendar.webp` — Availability calendar ✅
 
 - **Capture:** Availability calendar
 - **Must be visible:** Calendar grid; Blocked dates
@@ -540,21 +549,21 @@ Folder: `public/portfolio/projects/sarion-stays/` · Case study: `/portfolio/pro
 - **Alt text (configured):** Availability calendar — Unit availability with synchronized bookings.
 - **Remove / sanitize:** Guest names
 
-### `properties.webp` — Properties & units
+### `properties.webp` — Channel sync ✅
 
 - **Capture:** Properties
 - **Must be visible:** Properties; Units
 - **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
-- **Purpose:** Property list with units.
+- **Purpose:** Blocked dates and iCal feeds synchronized from booking channels.
 - **Appears in:** Case-study gallery and the “Properties & units” module card
 - **Priority:** Optional
-- **Alt text (configured):** Properties & units — Property list with units.
+- **Alt text (configured):** Channel sync — Blocked dates and iCal feeds synchronized from booking channels.
 
 ## Interactive Product Customization System
 
 Folder: `public/portfolio/projects/product-customizer/` · Case study: `/portfolio/projects/product-customizer`
 
-### `editor.webp` — Design editor
+### `editor.webp` — Design editor ✅
 
 - **Capture:** Editor
 - **Must be visible:** Canvas with template; Colour controls; Text/image tools
@@ -563,16 +572,6 @@ Folder: `public/portfolio/projects/product-customizer/` · Case study: `/portfol
 - **Appears in:** Project card thumbnail (home + /portfolio/projects) and case-study hero
 - **Priority:** Essential
 - **Alt text (configured):** Design editor — Canvas editor with recoloring and layer tools.
-
-### `preview.webp` — Preview & export
-
-- **Capture:** Preview / export dialog
-- **Must be visible:** Preview; PNG/PDF export
-- **Viewport:** 1440 × 900 (desktop) · **Aspect ratio:** 16:10
-- **Purpose:** Finished design preview with export options.
-- **Appears in:** Case-study gallery and the “Preview & export” module card
-- **Priority:** Optional
-- **Alt text (configured):** Preview & export — Finished design preview with export options.
 
 ## Optional: demo videos
 

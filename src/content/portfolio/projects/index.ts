@@ -5,7 +5,6 @@ import { enterpriseCrm } from "./enterprise-crm";
 import { fieldOperations } from "./field-operations";
 import { commercePricing } from "./commerce-pricing";
 import { commercePlatform } from "./commerce-platform";
-import { aiKnowledgeCopilot } from "./ai-knowledge-copilot";
 import { sarionStudio } from "./sarion-studio";
 import { sarionOs } from "./sarion-os";
 import { sarionStays } from "./sarion-stays";
@@ -21,7 +20,6 @@ export const PROJECTS: Project[] = [
   enterpriseCrm,
   fieldOperations,
   commercePricing,
-  aiKnowledgeCopilot,
   commercePlatform,
   sarionStudio,
   sarionOs,

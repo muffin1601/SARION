@@ -285,6 +285,19 @@ export const enterpriseCrm: Project = {
       },
       C,
     ),
+    shot(
+      {
+        id: "followups",
+        file: "followups.webp",
+        title: "Follow-ups",
+        description: "Due and upcoming lead follow-ups.",
+        order: 5,
+        module: "Sales pipeline",
+        page: "Today's follow-ups",
+        mustShow: ["Follow-up queue"],
+      },
+      C,
+    ),
   ],
   seo: {
     title: "Enterprise CRM & Sales Automation Case Study",

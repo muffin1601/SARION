@@ -180,8 +180,8 @@ export const sarionStays: Project = {
       {
         id: "properties",
         file: "properties.webp",
-        title: "Properties & units",
-        description: "Property list with units.",
+        title: "Channel sync",
+        description: "Blocked dates and iCal feeds synchronized from booking channels.",
         order: 2,
         module: "Properties & units",
         page: "Properties",

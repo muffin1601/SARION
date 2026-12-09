@@ -145,19 +145,6 @@ export const productCustomizer: Project = {
       },
       C,
     ),
-    shot(
-      {
-        id: "preview",
-        file: "preview.webp",
-        title: "Preview & export",
-        description: "Finished design preview with export options.",
-        order: 2,
-        module: "Preview & export",
-        page: "Preview / export dialog",
-        mustShow: ["Preview", "PNG/PDF export"],
-      },
-      C,
-    ),
   ],
   seo: {
     title: "Interactive Product Customization System Case Study",

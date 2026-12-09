@@ -28,12 +28,12 @@ const LAYERS = [
   {
     layer: "Data",
     items: ["PostgreSQL", "Firestore", "MongoDB", "pgvector"],
-    systems: "ERP · CRM · AI Copilot",
+    systems: "ERP · CRM",
   },
   {
     layer: "Automation & AI",
     items: ["Event engine", "RAG", "OCR", "Whisper"],
-    systems: "Sarion · AI Copilot · Studio",
+    systems: "Sarion · Studio",
   },
   {
     layer: "Cloud & Delivery",

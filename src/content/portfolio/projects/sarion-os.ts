@@ -208,8 +208,8 @@ export const sarionOs: Project = {
       {
         id: "tasks",
         file: "tasks.webp",
-        title: "Tasks",
-        description: "Team task board with assignment.",
+        title: "Team pulse",
+        description: "Team capacity, progress and recent activity.",
         order: 2,
         module: "Teams & tasks",
         page: "Tasks",
