@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function MarketingRootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head><PlausibleScript /><GoogleAnalytics /><AhrefsAnalytics /><ClarityAnalytics /></head>
+      <head><meta name="business-profile-verification" content="JTcVUErHwx_GumsnVzFvAwTeFxMrUiTRGQZRVi6nBwU" /><PlausibleScript /><GoogleAnalytics /><AhrefsAnalytics /><ClarityAnalytics /></head>
       <body suppressHydrationWarning className={`${inter.variable} ${geist.variable} ${fraunces.variable} font-sans`}>
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           <ServiceWorkerCleanup /><PostHogProvider />{children}
